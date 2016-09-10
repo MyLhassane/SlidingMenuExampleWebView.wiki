@@ -1,4 +1,2 @@
-Welcome to the SlidingMenuExampleWebView wiki!
+Welcome to the Sliding Menu Example Web View wiki!
 
-fragment1.java
-fragment1.xml
